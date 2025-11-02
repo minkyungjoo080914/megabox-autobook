@@ -1,0 +1,11 @@
+{
+  "username": "your_id_or_email",
+  "password": "your_password",
+  "theater_code": "###",
+  "movie_code": "###",
+  "show_date": "2025-11-15",
+  "start_time": "19:00",
+  "poll_interval_sec": 5,
+  "headless": false,
+  "stop_before_payment": true
+}
